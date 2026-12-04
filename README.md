@@ -12,8 +12,7 @@ I've built 4 projects so far, and I'm just getting started.
 ---
 
 ### 🚧 Currently working on
-- **[Project 1]** – [short description]
-- **[Project 2]** – [short description]
+- SellerPulse – A web app helping sellers sell items on Ebay. 
 
 ### 🛠️ Tech & Tools
 `[Javascript]` `[Unreal Engine 5]` `[C++]` `[Blueprints]` `[ebay APIs]` `[Git]`
