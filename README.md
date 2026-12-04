@@ -12,7 +12,8 @@ I've built 4 projects so far, and I'm just getting started.
 ---
 
 ### 🚧 Currently working on
-- SellerPulse – A web app helping sellers sell items on Ebay. 
+- SellerPulse – A web app helping sellers sell items on Ebay.
+- GitWrapped - Summary of monthly and yearly progress.
 
 ### 🛠️ Tech & Tools
 `[Javascript]` `[Unreal Engine 5]` `[C++]` `[Blueprints]` `[ebay APIs]` `[Git]`
