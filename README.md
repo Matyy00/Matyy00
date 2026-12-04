@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hey there! 👋
 
-<!--
-**Matyy00/Matyy00** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Mateusz, a beginner developer based in Poland.
 
-Here are some ideas to get you started:
+I build AI-powered apps and the occasional game in Unreal Engine 5.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+If an idea pops into my head, chances are I'll try to build it and level up along the way.
+
+My main tech stack is JavaScript, React native , Blueprints. My favorite tools are VS Code, Unreal Engine 5, Arena AI, Claude.
+I've built 4 projects so far, and I'm just getting started.
+
+---
+
+### 🚧 Currently working on
+- **[Project 1]** – [short description]
+- **[Project 2]** – [short description]
+
+### 🛠️ Tech & Tools
+`[Javascript]` `[Unreal Engine 5]` `[C++]` `[Blueprints]` `[ebay APIs]` `[Git]`
+
+### Fun Facts
+- I'm obsessed with games and new tech
+- I love motorsport, my favorite driver is CL16
+- I make AI-powered apps, and UE5 games without AI
+- **Hobbies:** gaming, motorsport, building things, gym
